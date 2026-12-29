@@ -27,3 +27,11 @@ Live Circuit Simulation: [https://wokwi.com/projects/484786630606614529](url)
 ## How to Run
 1. Open [https://wokwi.com/projects/484786630606614529](url) and click **Start Simulation**.
 2. Click on the **HC-SR04 Ultrasonic Sensor** and drag the distance slider below `40 cm` to plot real-time target dots on the OLED screen.
+
+# Problems I faced
+
+1. I had to watch many youtube tutorials to even know in which direction I wanted to go with this project. As there are many variations and things I desired to incorporate that were too much of a pain.
+   
+2. Since I do not have any material, I was very irritated that I couldn't do a simple sonar such as in some of the videos I saw, I had to settle for a prototype that has way more code but at least most of the variables and steps I know what they are and their role in the code. My back and forth with AI just to find an alternative where I could do a functioning sonar using Processing UI was too long and I would have used way too much AI and not understand nearly enough of what my code does. But also thanks to AI I hae thorough comments of what each line does so it sticks
+
+3. I have to get used to making comments. 
